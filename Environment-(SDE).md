@@ -16,4 +16,23 @@ There are many parts to this environment setup, lets break them into parts:
 
 The Api-gateway repository is setup for CICD pipeline, and deploys the code on both instances upon GitHub commits. 
 
-**The load balancer setup will be posted next.**
+***
+
+## The full infrastructure is now setup with load balancer, and here is how it looks...
+
+![EnvWithLoadBalancer.png](https://github.com/airavata-courses/spring17-API-Server/blob/wiki-content/wiki-content/EnvWithLoadBalancer.png)
+
+**Brief**: As we already had the API servers setup in our last step, we added the load balancing capability with the help of HAproxy and consul, therefore the whole setup now consist of 2 AutoScaling Groups and 3 instances as shown in the figure. Below are the changes to existing components followed by a description of new components and why did we chose them.
+
+**Changes:**
+* Pre-Baked AMI, Now it has all of our public keys baked into them, eliminating the manual procedure of adding keys
+* Some changes to userdata.sh script and Code deploy scripts to accommodate the consul installation on all three instances
+* Created a Separate branch for load balancer with CI/CD enabled, this branch will only deploy to load-balancer instance
+
+###**New Components**
+
+1. **Consul:**
+2. **HAproxy:**  
+3. **Service discovery:**
+
+// Content coming up soon, bear with us !!!
