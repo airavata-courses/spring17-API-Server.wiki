@@ -5,6 +5,7 @@ The idea here is to see how it is possible to use the Apache Curator a high-leve
 Apache Curator is primarily a high-level Zookeeper API for Java. In order to provide the functionalities provided by Curator for other languages than Java, it provides 2 different options: Service Discovery Server and Curator RPC. In this implementation, I am using the Curator RPC. Curator RPC is a small curator client built using java which exposes all the curator APIs through Apache Thrift Interface.  Using this, all the languages supported by Apache Thrift can use the Curator Functionality.
 
 
+![Architecture Diagram](https://ibb.co/gG9B1F)
 
 ### Service Discovery
 Service Discovery part of the curator is straight forward, as it provides direct APIs for doing so. The service has to register with the zookeeper using the curator API along with URL to access it, nad the name of the service. And the service has to keep one polling the Curator RPC in the required interval to make sure that the service remains available, otherwise, the Curator RPC deletes the service entry from the zookeeper.
