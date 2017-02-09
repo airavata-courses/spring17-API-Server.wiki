@@ -4,9 +4,30 @@
 
 A mock thrift service to mimic the behaviour of api-gateway in Apache Airavata, this repository purpose is to solve some of the actual issue's effecting the airavata's development. For more information on the problem descriptions please refer : [Airavata Courses](http://courses.airavata.org/).
 
-###Theme: API Gateway Load Balancing
+###Problem Statement: API Gateway Load Balancing
 
-Our first task is to improve upon the load balancing capabilities of Apache Airavata, API gateway is a part of Airavata's middleware service, providing the essential abstraction and security needed to several micro-services deployed as Component programming interfaces. API gateway is deployed on a single instance in production, hence is the single point of failure for the whole middleware service, therefore this repository will serve as the test bench for trying out all the load balancing and infrastructural technologies and come up with a feasible solution for Airavata. Please refer [Airavata Docs](http://airavata.apache.org/learning.html) for more details about the architecture.
+Our first task is to improve upon the load balancing capabilities of Apache Airavata, API gateway is a part of Airavata's middleware service, providing the essential abstraction and security needed to several micro-services deployed as Component programming interfaces. API gateway is deployed on a single instance in production, hence is the single point of failure for the whole middleware service, therefore this repository will serve as the test bench for trying out all the load balancing and infrastructural technologies and come up with a feasible solution for Airavata.Along with load-balancing, this preoject also serves the infrastructural needs associated with the solution. Please refer [Airavata Docs](http://airavata.apache.org/learning.html) for more details about the architecture.
 
-For solution to the above mentioned Theme, here is a blog written by Anuj Bhandar, one of the students working on this theme, [Blog Link](https://anujbhan.github.io/blogs/api-loadBalancing-airavata)
+###Code Running Instructions:
 
+new page will go here
+
+###Possible solutions:
+
+There are two main areas of work here:
+
+1. **Software Defined Environment:** This part addresses the infrastructural needs for deploying the API-Gateway, or in general defines the next generation environment by adopting DevOps, we tried two different approaches for this.
+   * AWS centric Infrastructure: This [Blog](https://anujbhan.github.io/blogs/api-loadBalancing-airavata) by Anuj Bhandar, one of the students working on this project, explains the infrastructure set-up.
+   * The last solution was criticized for being heavily dependent on AWS, hence this time around, we have introduced Terraform (https://www.terraform.io/), a cloud agnostic tool to manage infrastructure for multiple cloud vendors, basically, this solution adds a abstraction layer on top of cloud specific technologies and provides a unified platform to create, change, evolve and destroy infrastructure with ease. 
+
+2. **Load-Balancing:** Our main concern when researching about this topic was to introduce dynamic and automated nature to load-balancing architecture, or to rephrase it, we were more concerned about service discovery and automated configuration of load balancer service. Hence below mentioned are the possible solutions,
+   * [Consul](https://www.consul.io/) for service discovery and [Fabio](https://github.com/eBay/fabio), this [Blog](https://anujbhan.github.io/blogs/api-loadBalancing-airavata) explains in brief about this solution.
+   * [Consul](https://www.consul.io/) for service discovery and [consul template](https://github.com/hashicorp/consul-template) plus [HAProxy](http://www.haproxy.org/) for load balancing.
+
+###Solution evaluations:
+
+list the pitfalls, methodology, test graphs and ways to test fault tolerance
+
+###Conclusion:
+
+Explain why this solutions is good for Airavata
