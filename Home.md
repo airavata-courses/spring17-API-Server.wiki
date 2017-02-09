@@ -10,7 +10,7 @@ Our first task is to improve upon the load balancing capabilities of Apache Aira
 
 ###Code Running Instructions:
 
-new page will go here
+Refer this [page](https://github.com/airavata-courses/spring17-API-Server/wiki/Code-Running-Instructions) for instructions.
 
 ###Possible solutions:
 
@@ -21,7 +21,7 @@ There are two main areas of work here:
    * The last solution was criticized for being heavily dependent on AWS, hence this time around, we have introduced Terraform (https://www.terraform.io/), a cloud agnostic tool to manage infrastructure for multiple cloud vendors, basically, this solution adds a abstraction layer on top of cloud specific technologies and provides a unified platform to create, change, evolve and destroy infrastructure with ease. 
 
 2. **Load-Balancing:** Our main concern when researching about this topic was to introduce dynamic and automated nature to load-balancing architecture, or to rephrase it, we were more concerned about service discovery and automated configuration of load balancer service. Hence below mentioned are the possible solutions,
-   * [Consul](https://www.consul.io/) for service discovery and [Fabio](https://github.com/eBay/fabio), this [Blog](https://anujbhan.github.io/blogs/api-loadBalancing-airavata) explains in brief about this solution.
+   * [Consul](https://www.consul.io/) for service discovery and [Fabio](https://github.com/eBay/fabio) for load balancing, this [Blog](https://anujbhan.github.io/blogs/api-loadBalancing-airavata) explains in brief about this solution.
    * [Consul](https://www.consul.io/) for service discovery and [consul template](https://github.com/hashicorp/consul-template) plus [HAProxy](http://www.haproxy.org/) for load balancing.
 
 ###Solution evaluations:
