@@ -20,3 +20,9 @@ The disadvantage of this approach is that it is up to the service to fetch and u
 
 # Advantages of using this approach
 
+
+
+# Load balancing testing by using Jmeter
+We ran load testing with our setup using a Custom sampler for Jmeter.
+  
+
