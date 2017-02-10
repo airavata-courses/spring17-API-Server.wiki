@@ -13,12 +13,16 @@ Our first task is to improve upon the load balancing capabilities of Apache Aira
 There are two main areas of work here:
 
 1. **Software Defined Environment:** This part addresses the infrastructural needs for deploying the API-Gateway, or in general defines the next generation environment by adopting DevOps, we tried two different approaches for this.
-   * AWS centric Infrastructure: This [Blog](https://anujbhan.github.io/blogs/api-loadBalancing-airavata) by Anuj Bhandar, one of the students working on this project, explains the infrastructure set-up.
+   * Aws centric infrastructure: We setup the whole environment using AWS console, though it served our purpose of fault tolerance, managing this infrastructure was not easy and also this solution was of no value when multiple cloud vendors were in picture.  
    * The last solution was criticized for being heavily dependent on AWS, hence this time around, we have introduced Terraform (https://www.terraform.io/), a cloud agnostic tool to manage infrastructure for multiple cloud vendors, basically, this solution adds a abstraction layer on top of cloud specific technologies and provides a unified platform to create, change, evolve and destroy infrastructure with ease. 
 
 2. **Load-Balancing:** Our main concern when researching about this topic was to introduce dynamic and automated nature to load-balancing architecture, or to rephrase it, we were more concerned about service discovery and automated configuration of load balancer service. Hence below mentioned are the possible solutions,
    * [Consul](https://www.consul.io/) for service discovery and [Fabio](https://github.com/eBay/fabio) for load balancing, this [Blog](https://anujbhan.github.io/blogs/api-loadBalancing-airavata) explains in brief about this solution.
    * [Consul](https://www.consul.io/) for service discovery and [consul template](https://github.com/hashicorp/consul-template) plus [HAProxy](http://www.haproxy.org/) for load balancing.
+
+**Blogs  by developers describing solution in detail:**
+
+1. **Anuj Bhandar:** This blog explains in detail solution proposed, please read it [here](https://anujbhan.github.io/blogs/API-loadbalance-blog).
 
 ###Solution evaluations:
 
