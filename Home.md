@@ -1,14 +1,16 @@
-![Apache Airavata](http://airavata.apache.org/assets/img/airavata-brand.png) 
-#Apache Airavata
-##**Welcome to the spring17-API-Server wiki!**
+![Apache Airavata](http://airavata.apache.org/assets/img/airavata-brand.png)
+ 
+# Apache Airavata
+
+## **Welcome to the spring17-API-Server wiki!**
 
 A mock thrift service to mimic the behaviour of api-gateway in Apache Airavata, this repository purpose is to solve some of the actual issue's effecting the airavata's development. For more information on the problem descriptions please refer : [Airavata Courses](http://courses.airavata.org/).
 
-###Problem Statement: API Gateway Load Balancing
+### Problem Statement: API Gateway Load Balancing
 
 Our first task is to improve upon the load balancing capabilities of Apache Airavata, API gateway is a part of Airavata's middleware service, providing the essential abstraction and security needed to several micro-services deployed as Component programming interfaces. API gateway is deployed on a single instance in production, hence is the single point of failure for the whole middleware service, therefore this repository will serve as the test bench for trying out all the load balancing and infrastructural technologies and come up with a feasible solution for Airavata.Along with load-balancing, this preoject also serves the infrastructural needs associated with the solution. Please refer [Airavata Docs](http://airavata.apache.org/learning.html) for more details about the architecture.
 
-###Possible solutions:
+### Possible solutions:
 
 There are two main areas of work here:
 
@@ -24,23 +26,23 @@ There are two main areas of work here:
 
 1. **Anuj Bhandar:** This blog explains in detail solution proposed, please read it [here](https://anujbhan.github.io/blogs/API-loadbalance-blog).
 
-###Solution evaluations:
+### Solution evaluations:
 
 list the pitfalls, methodology, test graphs and ways to test fault tolerance
 
-###Conclusion:
+### Conclusion:
 
 Explain why this solutions is good for Airavata
 
-###Wiki for Code Instructions:
+### Wiki for Code Instructions:
 
 Refer this [page](https://github.com/airavata-courses/spring17-API-Server/wiki/Code-Running-Instructions) for instructions.
 
-###Git Commits by Developers:
+### Git Commits by Developers:
 
 * **Anuj Bhandar:** Contributions to this Project Software Defined Environment, Infrastructure and CICD pipeline, please find my commit history [here](https://github.com/airavata-courses/spring17-API-Server/commits?author=anujbhan)
 
-###Discussions on the Apache Airavata Developer List:
+### Discussions on the Apache Airavata Developer List:
 
 * **Anuj Bhandar:** 
   * Project startup --> [Here](http://mail-archives.apache.org/mod_mbox/airavata-dev/201701.mbox/%3C9b9d6144-1143-a9d4-0228-1df944c27b69%40gmail.com%3E)
